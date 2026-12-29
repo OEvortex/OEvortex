@@ -153,15 +153,6 @@ Founder at [**@HelpingAI**](https://github.com/HelpingAI), focused on making pow
   <img width="100%" src="https://gitshine.com/card/OEvortex?theme=night" alt="GitShine GitHub stats for OEvortex"/>
 </a>
 
-<br/><br/>
-
-<a href="https://gitshine.com/stats/OEvortex">
-  <img width="49%" src="https://gitshine.com/card/OEvortex?theme=night&layout=languages" alt="Top languages"/>
-</a>
-<a href="https://gitshine.com/stats/OEvortex">
-  <img width="49%" src="https://gitshine.com/card/OEvortex?theme=night&layout=compact" alt="Contribution streak"/>
-</a>
-
 </div>
 
 ---
