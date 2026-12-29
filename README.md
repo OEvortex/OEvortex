@@ -165,6 +165,7 @@ I build open-source AI infrastructure and developer tools with a focus on privac
 <a href="https://huggingface.co/OEvortex"><img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
 <a href="https://www.youtube.com/@OEvortex"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
 <a href="https://www.instagram.com/oevortex/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://t.me/OEvortex2"><img src="https://img.shields.io/badge/Telegram-OEvortex2-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
 
 <br/><br/>
 
