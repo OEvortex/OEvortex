@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E676,55:00BCD4,100:7C3AED&height=220&section=header&text=VORTEX&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Researcher%20%E2%80%A2%20Founder%20%40HelpingAI&descAlignY=59&descSize=17" width="100%" alt="Vortex banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E676,55:00BCD4,100:7C3AED&height=220&section=header&text=VORTEX&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Researcher%20%E2%80%A2%20Open%20Source%20Builder&descAlignY=59&descSize=17" width="100%" alt="Vortex banner"/>
 
 <a href="https://github.com/OEvortex">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00E676&center=true&vCenter=true&width=720&lines=Building+open-source+AI+infrastructure;Agent+harnesses+%7C+LLM+tooling+%7C+Terminal+UIs;Crafting+privacy-first+developer+tools" alt="Typing SVG" />
@@ -29,7 +29,7 @@
 
 I build **recursively intelligent, privacy-first AI systems** and developer tools that put users in control.
 
-Founder at [**@HelpingAI**](https://github.com/HelpingAI), focused on making powerful AI accessible without sacrificing privacy, transparency, or craft. I care about agentic systems, terminal-native tooling, clean interfaces, and software that feels fast to use.
+I build open-source AI infrastructure and developer tools with a focus on privacy, transparency, and craft. I care about agentic systems, terminal-native tooling, clean interfaces, and software that feels fast to use.
 
 - **Focus:** AI agents, LLM infrastructure, developer tooling, terminal UIs
 - **Currently building:** the **Ctx** ecosystem and open-source Python packages
@@ -165,7 +165,6 @@ Founder at [**@HelpingAI**](https://github.com/HelpingAI), focused on making pow
 <a href="https://huggingface.co/OEvortex"><img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
 <a href="https://www.youtube.com/@OEvortex"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
 <a href="https://www.instagram.com/oevortex/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="https://t.me/official_helpingai"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
 
 <br/><br/>
 
