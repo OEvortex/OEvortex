@@ -149,8 +149,8 @@ Founder at [**@HelpingAI**](https://github.com/HelpingAI), focused on making pow
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=OEvortex&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E676&icon_color=00BCD4&text_color=C9D1D9&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OEvortex&layout=compact&hide_border=true&bg_color=0D1117&title_color=00BCD4&text_color=C9D1D9&langs_count=8" alt="Top languages"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=OEvortex&theme=github_dark" alt="GitHub stats"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=OEvortex&theme=github_dark" alt="Top languages"/>
 
 <br/><br/>
 
