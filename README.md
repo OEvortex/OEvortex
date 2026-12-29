@@ -15,7 +15,7 @@
       <br>
       <h2 align="left">Hey, I'm Vortex 👋</h2>
       <p align="left" style="font-size: 15px; line-height: 1.7;">
-        I build <b>Recurvisly intellgent, privacy-first AI</b> that puts users in control.
+        I build <b>recursively intelligent, privacy-first AI</b> that puts users in control.
         <br><br>
         Founder at <a href="https://github.com/HelpingAI"><b>@HelpingAI</b></a> — crafting tools that bridge cutting-edge AI with everyday developers.
         <br><br>
@@ -40,12 +40,12 @@
 <table width="100%" border="0" cellpadding="10">
   <tr>
     <td width="33%" align="center" valign="top">
-      <a href="https://github.com/OEvortex/Webscout">
-        <img src="https://img.shields.io/badge/Webscout-00e676?style=for-the-badge&logo=python&logoColor=white"/>
+      <a href="https://github.com/OEvortex/llm4free">
+        <img src="https://img.shields.io/badge/LLM4Free-00e676?style=for-the-badge&logo=python&logoColor=white"/>
       </a>
       <br><br>
-      <img src="https://img.shields.io/github/stars/OEvortex/Webscout?style=flat-square&color=ffd700&label=Stars"/>
-      <img src="https://img.shields.io/github/languages/code-size/OEvortex/Webscout?style=flat-square&color=blue&label=Size"/>
+      <img src="https://img.shields.io/github/stars/OEvortex/llm4free?style=flat-square&color=ffd700&label=Stars"/>
+      <img src="https://img.shields.io/github/languages/code-size/OEvortex/llm4free?style=flat-square&color=blue&label=Size"/>
       <br>
       <i>All-in-one Python toolkit for search, AI, media & CLI</i>
     </td>
@@ -82,11 +82,11 @@
       <img src="https://img.shields.io/github/stars/OEvortex/Gemini-Chat-API?style=flat-square&color=ffd700"/>
     </td>
     <td width="25%" align="center">
-      <a href="https://github.com/OEvortex/JARVIS">
-        <img src="https://img.shields.io/badge/JARVIS-ff6b35?style=for-the-badge&logo=python&logoColor=white"/>
+      <a href="https://github.com/OEvortex/litprinter">
+        <img src="https://img.shields.io/badge/LitPrinter-ff6b35?style=for-the-badge&logo=python&logoColor=white"/>
       </a>
       <br>
-      <img src="https://img.shields.io/github/stars/OEvortex/JARVIS?style=flat-square&color=ffd700"/>
+      <img src="https://img.shields.io/github/stars/OEvortex/litprinter?style=flat-square&color=ffd700"/>
     </td>
     <td width="25%" align="center">
       <a href="https://github.com/OEvortex/revibe">
@@ -104,6 +104,54 @@
     </td>
   </tr>
 </table>
+
+<br>
+<hr>
+
+<h2 align="center">🧰 Ctx</h2>
+<br>
+
+<p align="center">
+  <a href="https://github.com/OEvortex/ctx-coding-agent">
+    <img src="https://img.shields.io/badge/ctx-agent-00e676?style=for-the-badge&logo=python&logoColor=white"/>
+  </a>
+  <a href="https://pypi.org/project/ctx-agent/">
+    <img src="https://img.shields.io/pypi/v/ctx-agent?style=for-the-badge&logo=pypi&logoColor=white&label=PyPI&color=00bcd4"/>
+  </a>
+  <a href="https://github.com/OEvortex/ctx-coding-agent/releases/tag/v2.0.4">
+    <img src="https://img.shields.io/badge/release-v2.0.4-7c3aed?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <br>
+  <i>Minimal coding agent with a native terminal UI</i>
+</p>
+
+<p align="center">
+  <a href="https://github.com/OEvortex/ctx-coding-agent/tree/main/packages/ctx">
+    <img src="https://img.shields.io/badge/ctx-sdk-00bcd4?style=for-the-badge&logo=python&logoColor=white"/>
+  </a>
+  <a href="https://pypi.org/project/ctx-sdk/">
+    <img src="https://img.shields.io/pypi/v/ctx-sdk?style=for-the-badge&logo=pypi&logoColor=white&label=PyPI&color=00e676"/>
+  </a>
+  <a href="https://github.com/OEvortex/ctx-coding-agent/releases/tag/v2.0.5">
+    <img src="https://img.shields.io/badge/release-v2.0.5-7c3aed?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <br>
+  <i>Provider-agnostic Python agent harness</i>
+</p>
+
+<p align="center">
+  <a href="https://github.com/OEvortex/ctx-coding-agent/tree/main/packages/term">
+    <img src="https://img.shields.io/badge/ctx-term-7c3aed?style=for-the-badge&logo=python&logoColor=white"/>
+  </a>
+  <a href="https://pypi.org/project/ctx-term/">
+    <img src="https://img.shields.io/pypi/v/ctx-term?style=for-the-badge&logo=pypi&logoColor=white&label=PyPI&color=00bcd4"/>
+  </a>
+  <a href="https://github.com/OEvortex/ctx-coding-agent/releases/tag/v2.1.0">
+    <img src="https://img.shields.io/badge/release-v2.1.0-00e676?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <br>
+  <i>Pure-Python terminal UI toolkit and widget runtime</i>
+</p>
 
 <br>
 <hr>
@@ -178,5 +226,5 @@
 </p>
 
 <p align="center">
-  <i>© 2025 OEvortex · Open source, always.</i>
+  <i>© 2026 OEvortex · Open source, always.</i>
 </p>
