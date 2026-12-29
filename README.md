@@ -149,12 +149,18 @@ Founder at [**@HelpingAI**](https://github.com/HelpingAI), focused on making pow
 
 <div align="center">
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=OEvortex&theme=github_dark" alt="GitHub stats"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=OEvortex&theme=github_dark" alt="Top languages"/>
+<a href="https://gitshine.com/stats/OEvortex">
+  <img width="100%" src="https://gitshine.com/card/OEvortex?theme=night" alt="GitShine GitHub stats for OEvortex"/>
+</a>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=OEvortex&theme=chartreuse-dark&hide_border=true&border_radius=12&background=0D1117&ring=00E676&fire=00BCD4&currStreakLabel=00E676&sideLabels=C9D1D9&dates=8B949E" width="75%" alt="GitHub streak"/>
+<a href="https://gitshine.com/stats/OEvortex">
+  <img width="49%" src="https://gitshine.com/card/OEvortex?theme=night&layout=languages" alt="Top languages"/>
+</a>
+<a href="https://gitshine.com/stats/OEvortex">
+  <img width="49%" src="https://gitshine.com/card/OEvortex?theme=night&layout=compact" alt="Contribution streak"/>
+</a>
 
 </div>
 
