@@ -39,54 +39,36 @@ I build open-source AI infrastructure and developer tools with a focus on privac
 
 ## Featured Projects
 
-<table>
+<div align="center">
+
+<table width="100%" border="0" cellspacing="12" cellpadding="0">
   <tr>
     <td width="50%" valign="top">
-      <h3>⚡ Ctx Coding Agent</h3>
-      <p>Minimal coding agent with a native terminal UI, built on the Ctx harness and terminal toolkit.</p>
-      <p>
-        <a href="https://github.com/OEvortex/ctx-coding-agent">
-          <img src="https://img.shields.io/badge/GitHub-ctx--coding--agent-00E676?style=flat-square&logo=github&labelColor=161b22" alt="ctx-coding-agent"/>
-        </a>
-        <a href="https://pypi.org/project/ctx-agent/">
-          <img src="https://img.shields.io/pypi/v/ctx-agent?style=flat-square&logo=pypi&label=ctx-agent&labelColor=161b22&color=00BCD4" alt="ctx-agent on PyPI"/>
-        </a>
-      </p>
+      <a href="https://github.com/OEvortex/ctx-coding-agent">
+        <img width="100%" src="https://gitshine.com/repo/OEvortex/ctx-coding-agent?theme=night" alt="ctx-coding-agent"/>
+      </a>
     </td>
     <td width="50%" valign="top">
-      <h3>🧰 LLM4Free</h3>
-      <p>All-in-one Python toolkit for web search, AI providers, media utilities, and modern LLM workflows.</p>
-      <p>
-        <a href="https://github.com/OEvortex/llm4free">
-          <img src="https://img.shields.io/badge/GitHub-llm4free-00BCD4?style=flat-square&logo=github&labelColor=161b22" alt="llm4free"/>
-        </a>
-        <a href="https://pypi.org/project/llm4free/">
-          <img src="https://img.shields.io/pypi/v/llm4free?style=flat-square&logo=pypi&label=llm4free&labelColor=161b22&color=00E676" alt="llm4free on PyPI"/>
-        </a>
-      </p>
+      <a href="https://github.com/OEvortex/llm4free">
+        <img width="100%" src="https://gitshine.com/repo/OEvortex/llm4free?theme=night" alt="llm4free"/>
+      </a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>✨ Aether</h3>
-      <p>Supercharge GitHub Copilot with multiple AI providers through a clean extension workflow.</p>
-      <p>
-        <a href="https://github.com/OEvortex/aether">
-          <img src="https://img.shields.io/badge/GitHub-aether-7C3AED?style=flat-square&logo=github&labelColor=161b22" alt="aether"/>
-        </a>
-      </p>
+      <a href="https://github.com/OEvortex/aether">
+        <img width="100%" src="https://gitshine.com/repo/OEvortex/aether?theme=night" alt="aether"/>
+      </a>
     </td>
     <td width="50%" valign="top">
-      <h3>🔎 DDG Search</h3>
-      <p>Model Context Protocol server for DuckDuckGo web search and URL content extraction.</p>
-      <p>
-        <a href="https://github.com/OEvortex/ddg_search">
-          <img src="https://img.shields.io/badge/GitHub-ddg__search-00BCD4?style=flat-square&logo=github&labelColor=161b22" alt="ddg_search"/>
-        </a>
-      </p>
+      <a href="https://github.com/OEvortex/ddg_search">
+        <img width="100%" src="https://gitshine.com/repo/OEvortex/ddg_search?theme=night" alt="ddg_search"/>
+      </a>
     </td>
   </tr>
 </table>
+
+</div>
 
 ---
 
