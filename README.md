@@ -72,39 +72,6 @@
   </tr>
 </table>
 
-<table width="100%" border="0" cellpadding="10">
-  <tr>
-    <td width="25%" align="center">
-      <a href="https://github.com/OEvortex/Gemini-Chat-API">
-        <img src="https://img.shields.io/badge/Gemini--API-4285F4?style=for-the-badge&logo=python&logoColor=white"/>
-      </a>
-      <br>
-      <img src="https://img.shields.io/github/stars/OEvortex/Gemini-Chat-API?style=flat-square&color=ffd700"/>
-    </td>
-    <td width="25%" align="center">
-      <a href="https://github.com/OEvortex/litprinter">
-        <img src="https://img.shields.io/badge/LitPrinter-ff6b35?style=for-the-badge&logo=python&logoColor=white"/>
-      </a>
-      <br>
-      <img src="https://img.shields.io/github/stars/OEvortex/litprinter?style=flat-square&color=ffd700"/>
-    </td>
-    <td width="25%" align="center">
-      <a href="https://github.com/OEvortex/revibe">
-        <img src="https://img.shields.io/badge/revibe-ff69b4?style=for-the-badge&logo=python&logoColor=white"/>
-      </a>
-      <br>
-      <img src="https://img.shields.io/github/stars/OEvortex/revibe?style=flat-square&color=ffd700"/>
-    </td>
-    <td width="25%" align="center">
-      <a href="https://github.com/OEvortex/copilot-api">
-        <img src="https://img.shields.io/badge/copilot--api-00bcd4?style=for-the-badge&logo=python&logoColor=white"/>
-      </a>
-      <br>
-      <img src="https://img.shields.io/github/stars/OEvortex/copilot-api?style=flat-square&color=ffd700"/>
-    </td>
-  </tr>
-</table>
-
 <br>
 <hr>
 
